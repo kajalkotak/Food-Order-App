@@ -1,0 +1,30 @@
+[
+  {
+    "id": "m1",
+    "name": "Sambar Rice",
+    "description": "A healthy South Indian dish",
+    "category": "south-indian",
+    "price": 90
+  },
+  {
+    "id": "m2",
+    "name": "Paneer Butter Masala",
+    "description": "Rich and creamy North Indian curry",
+    "category": "south-indian",
+    "price": 150
+  },
+  {
+    "id": "m3",
+    "name": "Veg Biryani",
+    "description": "Aromatic rice with veggies and spices",
+    "category": "south-indian",
+    "price": 120
+  },
+  {
+    "id": "m4",
+    "name": "Idli Sambar",
+    "description": "A healthy South Indian dish",
+    "category": "south-indian",
+    "price": 60
+  }
+]
